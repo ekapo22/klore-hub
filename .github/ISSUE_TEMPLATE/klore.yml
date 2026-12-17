@@ -37,6 +37,9 @@ body:
     id: imagenes
     attributes:
       label: Imágenes
+      description: Obligatorio. Arrastra aquí una o varias imágenes (la primera es la portada).
+    validations:
+      required: true
   - type: textarea
     id: comprobacion
     attributes:

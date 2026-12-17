@@ -54,6 +54,10 @@ jobs:
               await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number, body: 'No encuentro el archivo del mod: arrastra el .zip al campo "Archivo del mod" (editando el issue) y se publicará solo.' });
               return;
             }
+            if (!quitar && item.images.length === 0) {
+              await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number, body: 'Falta la imagen: todo lo que se publica lleva al menos una. Edita el issue, arrastra una captura al campo "Imágenes" y se publicará solo.' });
+              return;
+            }
             const path = seccion + '/index.json';
             const actual = await github.rest.repos.getContent({ ...context.repo, path });
             const indice = JSON.parse(Buffer.from(actual.data.content, 'base64').toString('utf8'));
