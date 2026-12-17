@@ -1,4 +1,19 @@
 {
-  "updated": "",
-  "items": []
+  "updated": "2026-12-17T18:32:00.077Z",
+  "items": [
+    {
+      "id": "1",
+      "kind": "novedad",
+      "title": "Prueba del robot (se borra sola)",
+      "author": "Ekapo22",
+      "type": "Novedad",
+      "version": "",
+      "description": "Comprobando que XV2 Suite publica bien.",
+      "download": "",
+      "file": "",
+      "images": [],
+      "date": "2026-12-17",
+      "issue": "https://github.com/ekapo22/klore-hub/issues/1"
+    }
+  ]
 }
