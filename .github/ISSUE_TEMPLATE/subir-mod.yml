@@ -1,0 +1,50 @@
+name: Subir mod a la Comunidad
+description: Comparte tu mod de Xenoverse 2 (se publica cuando lo aprueba el dueño del repositorio)
+title: "[Mod] "
+labels: ["mod-comunidad", "pendiente"]
+body:
+  - type: markdown
+    attributes:
+      value: "Lo más fácil es subirlo desde **XV2 Suite → Comunidad → Subir mi mod**: rellena esto solo y comprueba que al mod no le falte nada."
+  - type: input
+    id: titulo
+    attributes:
+      label: Título
+    validations:
+      required: true
+  - type: input
+    id: autor
+    attributes:
+      label: Autor
+    validations:
+      required: true
+  - type: input
+    id: tipo
+    attributes:
+      label: Tipo
+      description: Personaje, Skill, Ropa, Escenario, Misión…
+  - type: input
+    id: version
+    attributes:
+      label: Versión
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción
+  - type: textarea
+    id: archivo
+    attributes:
+      label: Archivo del mod
+      description: Arrastra aquí el .zip que prepara XV2 Suite (o tu .x2m dentro de un .zip).
+    validations:
+      required: true
+  - type: textarea
+    id: imagenes
+    attributes:
+      label: Imágenes
+      description: Arrastra aquí una o varias capturas.
+  - type: textarea
+    id: comprobacion
+    attributes:
+      label: Comprobación de XV2 Suite
+      render: text

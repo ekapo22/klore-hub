@@ -1,0 +1,44 @@
+name: Publicar en KLORE 2.0
+description: Solo el dueño del repositorio. Fotos, novedades y mods oficiales de KLORE 2.0
+title: "[KLORE] "
+labels: ["klore"]
+body:
+  - type: input
+    id: titulo
+    attributes:
+      label: Título
+    validations:
+      required: true
+  - type: input
+    id: tipo
+    attributes:
+      label: Tipo
+      description: Mod, Foto o Novedad
+    validations:
+      required: true
+  - type: input
+    id: autor
+    attributes:
+      label: Autor
+  - type: input
+    id: version
+    attributes:
+      label: Versión
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción
+  - type: textarea
+    id: archivo
+    attributes:
+      label: Archivo del mod
+      description: Solo si es un mod. Arrastra aquí el .zip.
+  - type: textarea
+    id: imagenes
+    attributes:
+      label: Imágenes
+  - type: textarea
+    id: comprobacion
+    attributes:
+      label: Comprobación de XV2 Suite
+      render: text
