@@ -22,6 +22,7 @@ jobs:
           script: |
             const { entrada, aplicar } = require('./scripts/publicar.js');
             const issue = context.payload.issue;
+            if (context.payload.action === 'labeled' && !['aprobado', 'retirar'].includes(context.payload.label.name)) return; // evita publicar dos veces
             const labels = issue.labels.map(l => l.name);
             const owner = context.repo.owner;
             const esDueno = issue.user.login.toLowerCase() === owner.toLowerCase();
