@@ -1,4 +1,21 @@
 {
-  "updated": "2026-12-17T18:35:56.584Z",
-  "items": []
+  "updated": "2026-12-18T09:41:40.113Z",
+  "items": [
+    {
+      "id": "2",
+      "kind": "mod",
+      "title": "Rokai inicio Remake",
+      "author": "Ekapo22",
+      "type": "Mod",
+      "version": "1.0",
+      "description": "regalo de bienvenida",
+      "download": "https://github.com/ekapo22/klore-hub/releases/download/subidas-2026-12/mxsst6q0swkg-Rokai_inicio_Remake_v1.0.zip",
+      "file": "Rokai_inicio_Remake_v1.0.zip",
+      "images": [
+        "https://github.com/ekapo22/klore-hub/releases/download/subidas-2026-12/mxsstbsl3d7w-Miniatura_Short_rokai.jpg"
+      ],
+      "date": "2026-12-18",
+      "issue": "https://github.com/ekapo22/klore-hub/issues/2"
+    }
+  ]
 }
